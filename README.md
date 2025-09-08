@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Vishwa Bandara 👋</h1>
 <p align="center">
-  <img src="https://via.placeholder.com/1200x300/404040/FFFFFF?text=Web+Developer" alt="Vishwa Bandara Banner" width="100%">
+  <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97" alt="Vishwa Bandara Banner" width="100%">
 </p>
 <br>
 
