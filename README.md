@@ -9,7 +9,7 @@
 </div>
 
 <p align="center">
-  I'm an undergraduate with a strong foundation in HNDIT, and I'm currently immersing myself in the world of web development. My current focus is on building a **Printing Press Website**, where I am applying and expanding my knowledge of **Laravel, React, and Bootstrap**. I thrive on new challenges and am always open to discussing ideas on web development and software design. Feel free to reach out to me! You can find me at **[your email here]**, or check out my fun fact: **[your fun fact here]**.
+  I'm an undergraduate with a strong foundation in HNDIT, and I'm currently immersing myself in the world of web development. My current focus is on building a **Printing Press Website**, where I am applying and expanding my knowledge of **Laravel, React, and Bootstrap**. I thrive on new challenges and am always open to discussing ideas on web development and software design. Feel free to reach out to me! You can find me at **vishwa@gmx.us**.
 </p>
 
 ---
